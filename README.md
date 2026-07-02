@@ -149,7 +149,7 @@ Most devs write code. I architect end-to-end pipelines — from **RAG-based inte
 
 -----
 
-## Let’s Connect!
+## Let’s Connect....
 
 Always down to talk code, collab on projects, or just geek out over tech. Don’t be a stranger!
 
