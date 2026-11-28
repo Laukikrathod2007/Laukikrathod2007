@@ -29,7 +29,7 @@ Most devs write code. I architect end-to-end pipelines — from **RAG-based inte
 
 **Right now, I’m:**
 
-- 🧱 Pursuing B.Tech in IT at **JSPM RSCOE, Pune** (CGPA: 8.85)
+- 🧱 Pursuing B.Tech in IT at **JSPM RSCOE, Pune** 
 - 🤖 Leading **Open Source Connect India** as a Campus Lead
 - 🦾 Scaling **CertifyPro** — an automated certificate dispatch engine
 - 🧠 Deep diving into **LangChain**, **LangGraph**, and specialized LLM agents
