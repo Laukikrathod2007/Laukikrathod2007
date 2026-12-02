@@ -34,7 +34,7 @@ Most devs write code. I architect end-to-end pipelines — from **RAG-based inte
 - 🦾 Scaling **CertifyPro** — an automated certificate dispatch engine
 - 🧠 Deep diving into **LangChain**, **LangGraph**, and specialized LLM agents
 
-**Philosophy:** Build with purpose. Solve with scale. Never stop contributing.
+**Philosophy:** Build with purpose. Solve with scale. Never stop .
 
 </td>
 
