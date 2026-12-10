@@ -1,38 +1,129 @@
 
-# Laukik Kishor Rathod
+<!-- LAUKIK KISHOR RATHOD | PROFILE README -->
 
-**AI Engineer / GenAI Developer. Building, breaking, and shipping.**
+<div align="center">
 
-[Portfolio](https://drillwise-three.vercel.app) · [LinkedIn](https://www.linkedin.com/in/laukik-rathod-182337311/) · [GitHub](https://github.com/Laukikrathod2007) · [Email](mailto:rathodlaukik184@gmail.com)
+  <!-- BANNER -->
+  <img src="assets/hero.svg" width="100%" alt="Laukik Rathod - AI Engineer"/>
 
-I build AI-powered products, multilingual RAG systems, agent workflows, and practical engineering tools.
+  <br/><br/>
 
-- 🏆 Led teams to **8+ national hackathon and coding wins**
-- 🤖 Building multilingual RAG and AI agent systems
-- 🚀 Turning ideas into production-ready projects
-- 🔬 Exploring applied AI research and reliable LLM systems
-- 🎓 B.Tech IT @ JSPM RSCOE (2028)
+  <img src="https://github.com/Laukikrathod2007.png"
+       width="115"
+       style="border-radius: 18px;"
+       alt="Laukik Rathod"/>
 
-### Featured Projects
+  <h1>Laukik Kishor Rathod</h1>
 
-- [DrillWise](https://drillwise-three.vercel.app) — Offset-well memory for Oil India drilling engineers
-- [PayKavach](https://github.com/Laukikrathod2007/build2026) — AI-powered UPI scam prevention
-- [InBoxIQ](https://huggingface.co/spaces/Laukik007/inboxiq#/try) — Gmail assistant with human approval
-- [NavCore](https://github.com/Laukikrathod2007/NavCore) — Offline multilingual hospital navigation
-- [Smart Resource Allocation](https://github.com/Laukikrathod2007/Smart_Resource_Allocation) — AI-powered disaster response
-- [ANUMAAN](https://github.com/Aayush-Deshpande/Maverick) — UAV engine digital twin and health monitoring
-- [CertifyPro](https://github.com/Laukikrathod2007/CertifyPro) — Automated certificate generation
+  <p><code>AI ENGINEER</code> · <code>GENAI</code> · <code>AGENTIC SYSTEMS</code></p>
+
+</div>
+
+---
+
+### About
+
+AI Engineer / Developer. I love building, experimenting, and shipping things.
+
+- AI, open source, and intelligent developer tools excite me.
+- I build multilingual RAG systems, AI agents, and practical ML applications.
+- I believe in learning by building and validating ideas through real-world projects.
+- Currently exploring **Agentic AI, LLMs, and Applied Machine Learning.**
+
+<br/>
+
+<a href="mailto:rathodlaukik184@gmail.com">
+  <img src="https://img.shields.io/badge/Send%20an%20email-161616?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/laukik-rathod-182337311/">
+  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Here are my socials**
+
+<a href="https://github.com/Laukikrathod2007">
+  <img src="https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/laukik-rathod-182337311/">
+  <img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:rathodlaukik184@gmail.com">
+  <img src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+---
+
+### Education
+
+**JSPM Rajarshi Shahu College of Engineering**
+
+B.Tech · Information Technology
+
+`2024 – 2028` · Pune, India
+
+---
+
+### Highlights
+
+- **8+** National hackathon and coding wins with my teams.
+- Built AI-powered solutions across healthcare, finance, and enterprise workflows.
+- Developed and deployed multiple end-to-end projects.
+- Interested in applied AI research and engineering.
+
+---
+
+### Selected Projects
+
+**[DrillWise ↗](https://drillwise-three.vercel.app)**
+
+Offset-well memory system for Oil India drilling engineers.
+
+**[PayKavach ↗](https://github.com/Laukikrathod2007/build2026)**
+
+AI-powered UPI scam prevention.
+
+**[InBoxIQ ↗](https://huggingface.co/spaces/Laukik007/inboxiq#/try)**
+
+Gmail AI assistant with human approval.
+
+**[NavCore ↗](https://github.com/Laukikrathod2007/NavCore)**
+
+Offline multilingual hospital navigation.
+
+**[Smart Resource Allocation ↗](https://github.com/Laukikrathod2007/Smart_Resource_Allocation)**
+
+AI-powered disaster response and volunteer dispatch.
+
+**[ANUMAAN ↗](https://github.com/Aayush-Deshpande/Maverick)**
+
+Digital twin and health monitoring for UAV engines.
+
+**[CertifyPro ↗](https://github.com/Laukikrathod2007/CertifyPro)**
+
+Automated certificate generation and delivery.
+
+---
 
 ### Tech Stack
 
-`Python` `C++` `TypeScript` `Next.js` `FastAPI` `PostgreSQL` `Gemini` `PyTorch` `RAG` `LLMs` `Docker` `Git`
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,nextjs,fastapi,postgres,docker,git,github&theme=dark"/>
+</p>
 
-### Currently Exploring
+---
 
-Multilingual RAG · Agentic AI · LLM Evaluation · Applied ML Research
+<div align="center">
 
-### Connect
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-[LinkedIn](https://www.linkedin.com/in/laukik-rathod-182337311/) · [GitHub](https://github.com/Laukikrathod2007) · [Email](mailto:rathodlaukik184@gmail.com)
+**Open to AI/ML internships · Research · Collaborations**
 
-📍 Pune, India
+<a href="mailto:rathodlaukik184@gmail.com">GET IN TOUCH ↗</a>
+
+<br/><br/>
+
+<sub>MADE WITH INTENT · LAUKIK KISHOR RATHOD</sub>
+
+</div>
