@@ -19,7 +19,7 @@ I love building, experimenting, and shipping things.
 - [CertifyPro](https://github.com/Laukikrathod2007/CertifyPro) — Automated certificate generation.
 
 ### Tech Stack
-`Python` `C++` `TypeScript` `FastAPI` `Next.js` `PostgreSQL` `PyTorch` `Gemini` `Docker`
+`Python` `C++` `TypeScript` `FastAPI` `Next.js` `PostgreSQL` `PyTorch` `Gemini` 
 
 ### Connect with me
 [GitHub](https://github.com/Laukikrathod2007) · [LinkedIn](https://www.linkedin.com/in/laukik-rathod-182337311/) · [Email](mailto:rathodlaukik184@gmail.com)
