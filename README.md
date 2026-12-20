@@ -16,7 +16,7 @@ I love building, experimenting, and shipping things.
 - [PayKavach](https://github.com/Laukikrathod2007/build2026) — UPI scam prevention.
 - [InBoxIQ](https://huggingface.co/spaces/Laukik007/inboxiq#/try) — Gmail AI assistant.
 - [NavCore](https://github.com/Laukikrathod2007/NavCore) — Multilingual hospital navigation.
-- [CertifyPro](https://github.com/Laukikrathod2007/CertifyPro) — Automated certificate generation.
+- [CertifyPro](https://github.com/Laukikrathod2007/CertifyPro) — Automated certificate generation and Delivery.
 
 ### Tech Stack
 `Python` `C++` `TypeScript` `FastAPI` `Next.js` `PostgreSQL` `PyTorch` 
