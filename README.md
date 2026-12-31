@@ -3,7 +3,7 @@
 
 **AI Engineer | FDE | Developer**
 
-I love building, experimenting, and shipping things...
+I love building, experimenting, and shipping things.......
 
 - 🤖 Working on AI, RAG, and agentic systems.
 - 🚀 Building real-world AI-powered applications.
