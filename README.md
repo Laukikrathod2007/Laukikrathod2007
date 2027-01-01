@@ -1,7 +1,7 @@
 
 <h2>Hey, I'm Laukik 👋</h2>
 
-**AI Engineer |  | Developer**
+**AI Engineer | FDE | Developer**
 
 I love building, experimenting, and shipping things.......
 
